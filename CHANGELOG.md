@@ -5,6 +5,7 @@
 ### Changed
 
 - The app and its Quick Look extensions now use bundle ids starting with `com.creativytool`.
+- `uninstall.sh` also reports leftover extensions registered under the ids that 0.1.0 used.
 
 ## [0.1.0] - 2026-09-28
 

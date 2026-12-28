@@ -1,7 +1,8 @@
 # Manual verification checklist
 
 Unit tests (`xcodebuild test -scheme GPXPreview`) cover the parser, limits,
-geometry and rendering. The following needs a real install:
+geometry and rendering. `bash scripts/test-uninstall.sh` covers the leftover
+check of `uninstall.sh`. The following needs a real install:
 
 - [ ] `pluginkit -mAvvv -p com.apple.quicklook.preview | grep -A3 GPX` lists the preview extension
 - [ ] `pluginkit -mAvvv -p com.apple.quicklook.thumbnail | grep -A3 GPX` lists the thumbnail extension
