@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+
+- The app and its Quick Look extensions now use bundle ids starting with `com.creativytool`.
+
 ## [0.1.0] - 2026-09-28
 
 ### Added

@@ -8,7 +8,7 @@ import QuickLookThumbnailing
 /// Finder thumbnails don't appear".)
 final class ThumbnailProvider: QLThumbnailProvider {
 
-    private static let log = Logger(subsystem: "io.github.iwan-uschka.GPXPreview", category: "thumbnail")
+    private static let log = Logger(subsystem: "com.creativytool.GPXPreview", category: "thumbnail")
 
     override func provideThumbnail(for request: QLFileThumbnailRequest,
                                    _ handler: @escaping (QLThumbnailReply?, Error?) -> Void) {

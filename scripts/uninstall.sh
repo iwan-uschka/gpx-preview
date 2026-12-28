@@ -19,7 +19,7 @@ qlmanage -r >/dev/null 2>&1 || true
 qlmanage -r cache >/dev/null 2>&1 || true
 
 # PluginKit drops registrations asynchronously; report anything left over.
-for id in io.github.iwan-uschka.GPXPreview.QuickLook io.github.iwan-uschka.GPXPreview.Thumbnail; do
+for id in com.creativytool.GPXPreview.QuickLook com.creativytool.GPXPreview.Thumbnail; do
   out="$(pluginkit -m -i "$id" 2>/dev/null || true)"
   if [ -n "$out" ] && [ "$out" != "(no matches)" ]; then
     echo "⚠️  $id still listed by pluginkit (another copy on disk, or not yet dropped):"

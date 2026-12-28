@@ -6,7 +6,7 @@ import QuickLookUI
 /// (PDF) drawing of `PreviewLayout`.
 final class PreviewProvider: QLPreviewProvider, QLPreviewingController {
 
-    private static let log = Logger(subsystem: "io.github.iwan-uschka.GPXPreview", category: "preview")
+    private static let log = Logger(subsystem: "com.creativytool.GPXPreview", category: "preview")
 
     func providePreview(for request: QLFilePreviewRequest) async throws -> QLPreviewReply {
         let url = request.fileURL

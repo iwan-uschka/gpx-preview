@@ -1,7 +1,7 @@
 name: GPXPreview
 
 options:
-  bundleIdPrefix: io.github.iwan-uschka
+  bundleIdPrefix: com.creativytool
   deploymentTarget:
     macOS: "14.0"
   createIntermediateGroups: true
@@ -38,7 +38,7 @@ targets:
       - path: Sources/Shared
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: io.github.iwan-uschka.GPXPreview
+        PRODUCT_BUNDLE_IDENTIFIER: com.creativytool.GPXPreview
         # No space on purpose: a space in the bundle folder name crashes
         # PlugInKit's extension bootstrap. CFBundleDisplayName keeps "GPX Preview".
         PRODUCT_NAME: GPXPreview
@@ -58,7 +58,7 @@ targets:
       - path: Sources/Shared
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: io.github.iwan-uschka.GPXPreview.QuickLook
+        PRODUCT_BUNDLE_IDENTIFIER: com.creativytool.GPXPreview.QuickLook
         PRODUCT_NAME: GPXQuickLook
         INFOPLIST_FILE: Sources/QuickLook/Info.plist
         CODE_SIGN_ENTITLEMENTS: Sources/QuickLook/QuickLook.entitlements
@@ -73,7 +73,7 @@ targets:
       - path: Sources/Shared
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: io.github.iwan-uschka.GPXPreview.Thumbnail
+        PRODUCT_BUNDLE_IDENTIFIER: com.creativytool.GPXPreview.Thumbnail
         PRODUCT_NAME: GPXThumbnail
         INFOPLIST_FILE: Sources/Thumbnail/Info.plist
         CODE_SIGN_ENTITLEMENTS: Sources/Thumbnail/Thumbnail.entitlements
@@ -93,7 +93,7 @@ targets:
       - path: Sources/Shared
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: io.github.iwan-uschka.GPXPreview.Tests
+        PRODUCT_BUNDLE_IDENTIFIER: com.creativytool.GPXPreview.Tests
         GENERATE_INFOPLIST_FILE: YES
 
 schemes:
